@@ -1,6 +1,8 @@
 4.1 Classes/Modules + Descriptions
+
 4.2 MIS (interface) -> defined in terms of input/output
-4.3 Uses relationship
+
+4.3 Uses relationship\n
 4.4 Trace back to requirements in each class interface
 4.5 MID (implementation) -> For each class, description of implementation (private entities + class variables)
     -> Show how class variables are maintained by methods in class
