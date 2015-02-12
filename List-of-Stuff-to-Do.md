@@ -1,3 +1,5 @@
+3. Game set-up / validation and verification.
+
 4.1 Classes/Modules + Descriptions
 
 4.2 MIS (interface) -> defined in terms of input/output
@@ -17,3 +19,7 @@
 discussed testing yet – so you are on your own with this document ☺).
 
 Assignments 2 and 3
+
+Assignment 2: Be able to make moves, as well as check if the game is won (and by who, i.e. Red or Blue), a draw, or in progress.
+
+Assignment 3: AI
